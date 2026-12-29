@@ -1,0 +1,69 @@
+# Piko Chat Privacy Policy · 隐私政策
+
+Piko Chat for Chrome · v2.1.1 · 2026-12-29
+
+[English](#english) · [简体中文](#简体中文)
+
+## English
+
+Piko Chat uses your [Piko API](https://pikoapi.com/) key to answer questions, organize data, compare models and work on the current webpage. **Sending a message starts a model request. Sharing the current page takes a separate confirmation.** That confirmation also allows automatic actions for the current task.
+
+### Messages, selections and memory
+
+- **Send.** The first request includes your message, any attached text selection, enabled chat memory, the model ID, output language and task instructions. It does not automatically include a scan of the current page. The model can answer directly. If it needs the page, the first request has already been sent and may be billed even if you cancel the preview or page access fails.
+- **Selected text.** Using the right-click menu passes the selected text, site and page title to the side panel through Chrome session storage. You can edit or remove the excerpt before sending. The attached text goes with your message without waiting for a webpage preview.
+- **Chat memory.** On by default for new chats, it can include your note, recent messages, answers, tables, action summaries and excerpts from earlier turns in that chat. These can contain information from previous pages. Edit your note or turn memory off under **Chat memory** before sending. Turning it off leaves local history intact.
+- **Compare models.** Each selected model gets a separate request with the question, any attached excerpt and relevant prior exchanges from the comparison. A synthesis request shares the question, candidate model names and their answers with the model you choose. Continuing from a previous answer can copy exchanges into a new chat.
+
+### Working on a webpage
+
+1. **Local preview.** Clicking Piko Chat in the toolbar can grant temporary access to the active tab through Chrome’s `activeTab` permission. The panel checks tab and navigation changes locally. When the model requests the page, the extension uses `scripting` to inspect the active page’s main document and show a preview. It does not scan background tabs or collect a browsing history.
+2. **Sharing the page.** Confirming the preview lets the extension send Piko the site host, page title, visible text, scroll position and control details such as labels, link destination hosts and dropdown options. During this task, later requests can include updated page content, earlier excerpts and action results without another preview. The extension checks the full address and field state locally. It does not attach raw HTML, URL paths, query strings or existing input values as page fields. Visible text can still reveal private information.
+3. **Automatic actions.** After confirmation, the extension may scroll, click, fill ordinary fields and select options without asking at each step. The website can receive entered text and actions, which may replace content, submit data or change your account. When a sensitive step is detected, automation stops for manual handling. Filters can miss sensitive information. Avoid passwords, verification codes, payment details and confidential pages. You can pause or stop the task. Stopping cannot undo actions or recall requests already sent.
+
+### Services receiving data
+
+The extension connects directly over HTTPS to `https://pikoapi.com/v1`. It sends your API key in the authorization header. Fetching the model list uses `/models` without chat or page content. Model requests use `/chat/completions`. Piko receives connection data including your IP address and may route request content to the selected model’s provider. Ask Piko about server-side processing, logs, retention and deletion. Local deletion does not remove data already sent to Piko, model providers or websites.
+
+Links to Piko’s website can include referral tags identifying Piko Chat as the source. The extension has no separate relay server, advertising code or third-party analytics tracker. It does not sell user data or use it for targeted ads, credit scoring or lending decisions.
+
+### Local storage and deletion
+
+- **Key and settings.** The saved key stays in Chrome extension session storage. Choose **Settings → Clear key** or fully exit Chrome to clear it locally. To revoke it, use [Piko’s key manager](https://pikoapi.com/keys). Language, theme, model lists and preferences use extension local storage.
+- **History.** By default, local IndexedDB stores messages, answers, tables, notes, model IDs, timestamps, task status and action summaries. Summaries can include the site host, control label, action and outcome. Comparisons can retain source site and title. History does not store page snapshots, attached excerpts or typed action values as separate fields. Messages, answers and tables can reproduce them.
+- **Your controls.** Delete chats in **History**. Use **Earlier chats** for comparison and older records. Deleting a chat removes its local contents and index entry. For current chat records, a random ID remains marked as deleted to prevent an older window from restoring them. Delete any separate copies individually.
+- **Temporary chat.** Enable it before starting a chat or comparison to keep that conversation out of saved history. The two tools have separate settings. Requests still reach Piko. Opening a comparison in a new tab can temporarily pass the conversation, draft and attachment through Chrome session storage. Manage copied text and downloaded Markdown or CSV files separately.
+
+For general extension questions, use [GitHub Issues](https://github.com/a307012821/piko/issues). Issues are public. Do not post keys, private conversations or personal information. For account, billing or server-side data requests, contact [Piko](https://pikoapi.com/).
+
+## 简体中文
+
+Piko Chat 使用你的 [Piko API](https://pikoapi.com/) 密钥回答问题、整理数据、对比模型和操作当前网页。**点击「发送」就会发起模型请求。分享当前网页需要另行确认。** 确认网页预览后，扩展也可以在本轮任务中自动操作网页。
+
+### 消息、选中文字和会话记忆
+
+- **发送消息。** 首次请求包含本轮消息、附带的文字摘录、已启用的会话记忆、模型 ID、输出语言和任务指令。扩展不会自动附上当前网页的扫描结果。模型可以直接回答。若模型需要网页，在你看到预览前，首次请求就已经发出。取消预览或无法访问网页时，这次请求仍可能计费。
+- **选中文字。** 使用右键菜单时，扩展通过 Chrome 会话存储将选中文字、站点和网页标题传给侧栏。发送前可以编辑或移除摘录。保留的摘录正文会随消息一起发送，无需等待网页预览。
+- **会话记忆。** 新对话默认开启记忆，内容可包括本对话的备注、近期消息、回答、表格、操作摘要和较早轮次的摘录，其中可能包含先前网页的信息。请在发送前打开「会话记忆」修改备注或关闭记忆。关闭记忆会保留本机历史记录。
+- **多模型对比。** 扩展分别向选定的模型发送问题、附带的摘录和本次对比中相关的历史问答。使用「综合回答」时，你选择的综合模型会收到问题、候选模型名称和对应回答。从以往回答继续提问时，相关问答可复制到新对话中。
+
+### 操作当前网页
+
+1. **本机预览。** 点击工具栏中的 Piko Chat 时，Chrome 可通过 `activeTab` 临时授权扩展访问当前标签页。侧栏会在本机检查标签页切换和页面跳转。模型请求使用网页时，扩展才通过 `scripting` 读取当前页的主文档并显示预览。扩展不会扫描后台标签页或收集浏览历史。
+2. **分享网页。** 确认预览后，扩展可向 Piko 发送站点域名、页面标题、可见文字、滚动位置和控件信息，包括标签、链接目标域名和下拉选项。本轮后续请求可以继续发送更新后的页面内容、先前的网页摘录和操作结果，无需再次预览。扩展在本机核对完整网址和字段状态。请求不会将原始 HTML、网址路径、查询参数或输入框已有值作为网页字段发送。可见文字仍可能包含私人信息。
+3. **自动操作。** 确认后，扩展可自动滚动、点击、填写普通字段和选择下拉选项，无需逐步确认。网站可能收到填写的内容和操作指令，操作也可能覆盖原文、提交信息或改变账号状态。检测到敏感步骤时，自动操作会停止，需由你手动处理。过滤可能遗漏敏感信息，请避开密码、验证码、支付信息和保密页面。你可以暂停或停止任务。停止无法撤销已执行的操作或收回已发送的请求。
+
+### 数据接收方
+
+扩展通过 HTTPS 直连 `https://pikoapi.com/v1`，在请求的授权头中发送你的 API 密钥。获取模型列表时请求 `/models`，不附带对话或网页内容。模型请求使用 `/chat/completions`。Piko 会收到连接所需的网络信息，包括 IP 地址，并可能将请求内容转交给所选模型的服务商。有关服务器端处理、日志、保留和删除规则，请咨询 Piko。清除本机记录无法删除已经发送给 Piko、模型服务商或网站的数据。
+
+扩展中的 Piko 官网链接可以带有标明来源为 Piko Chat 的推广参数。扩展不设独立中转服务器，不集成广告代码或第三方行为分析工具，不出售用户数据，也不会将数据用于定向广告、信用评分或贷款决策。
+
+### 本机存储和删除
+
+- **密钥和设置。** 密钥保存在 Chrome 扩展会话存储中。可在「设置」里选择「清除密钥」或完全退出 Chrome 来清除本机密钥。如需撤销密钥，请前往 [Piko 密钥管理](https://pikoapi.com/keys)。语言、主题、模型列表和偏好保存在扩展本机存储中。
+- **历史记录。** 扩展默认在本机 IndexedDB 中保存消息、回答、表格、备注、模型 ID、时间、任务状态和操作摘要。摘要可包括站点域名、控件标签、操作类型和结果。多模型对比还可能保存摘录来源站点和标题。历史记录不会单独保存网页快照、摘录正文或自动填写的值，但消息、回答和表格可能包含这些内容。
+- **删除记录。** 在「历史记录」中删除对话。对比记录和旧版对话可在「以往对话」中删除。删除会移除本机对话内容和索引。新版对话的随机 ID 会保留删除标记，防止旧窗口重新写回。已另存到其他对话的副本需分别删除。
+- **临时对话。** 普通对话和多模型对比分别设置。开始前启用「临时对话」可以避免将本次对话写入历史，请求仍会发送给 Piko。在新标签页打开对比时，对话、草稿和附件可能通过 Chrome 会话存储临时传递。已复制到剪贴板的文字和已下载的 Markdown 或 CSV 文件需另外管理。
+
+有关扩展的一般问题，欢迎通过 [GitHub Issues](https://github.com/a307012821/piko/issues) 反馈。该渠道公开可见，请勿发布密钥、私人对话或个人信息。有关账号、账单或服务器端数据的请求，请联系 [Piko](https://pikoapi.com/)。

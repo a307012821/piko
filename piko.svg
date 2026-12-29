@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Piko API · pikoapi.com</title>
+  <desc id="desc">Piko connects applications to text, image and video models.</desc>
+  <defs>
+    <linearGradient id="cream" x2="1" y2="0.25">
+      <stop stop-color="#FFF1D9"/><stop offset="0.5" stop-color="#FFF9EE"/><stop offset="1" stop-color="#FFF0DE"/>
+    </linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.4" fill="#854F25" opacity=".14"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="28" fill="url(#cream)"/>
+  <rect width="1200" height="260" rx="28" fill="url(#grid)"/>
+  <!-- The brand mark is from pikoapi.com/static/piko/wordmark.svg. -->
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="208 18 1760 704" x="74" y="39" width="264" height="105.6" role="img" aria-label="Piko">
+  <g fill="#240a05">
+    <!-- The P and i share their outline at the bowl. -->
+    <path d="M213 657L215 207C215 161 251 125.5 296 125.5H397Q401.5 125.5 401.5 121V108
+      C401.5 91 414 79 432 79H530Q534 79 534 75V50C534 33 546 21 564 21H680
+      C698 21 710.5 33 710.5 50V100C710.5 83 722.5 70.5 740 70.5H820
+      C838 70.5 850 83 850 100V155C850 172 838 184.5 821 184.5H814Q812 184.5 812 187V217
+      C812 232 801 243.5 784.5 244C810 265 820 289 823.5 325.5
+      C837 306 855 297 880 297H957C996 297 1021.5 320 1021.5 360L1020.5 643
+      C1020.5 682 997 706 957 706H869C830 706 805 682 805 643C805 596 805.5 548 808.5 496.5
+      C779 559 720 597 645 597H506Q499 597 499 604L498.5 656
+      C498.5 693 472 719.5 434 719.5H277C239 719.5 213 695 213 657Z"/>
+    <!-- Shared k/o contour. The stepped counter and the o are transparent. -->
+    <path fill-rule="evenodd" d="M1034 652L1033.5 195C1033.5 161 1055 139 1090 139H1158
+      C1191 139 1213.7 161 1213.7 195V364Q1213.7 370 1218 369.5Q1226 369.5 1232 363L1324 251
+      Q1340 230.5 1367 230.5H1460C1489 230.5 1506 247 1506 274L1505 307
+      C1539 260 1589 235 1649 234.5L1796 234C1894 234 1962 299 1962 393V548
+      C1962 643 1900 707 1797 707H1631C1569 707 1521 680 1491 631.5L1490.5 657
+      C1490.5 688 1471 706.5 1440 706.5H1350Q1321 706.5 1305 687L1213.7 574V652
+      C1213.7 686 1193 707 1159 707H1088C1055 707 1034 686 1034 652Z
+      M1475 369H1458Q1442.5 369 1441.5 384L1440 402Q1439 418 1422 419L1404 419.4
+      Q1390.5 419.5 1389.5 433L1388 444Q1386 458 1370 458.5L1361 459Q1351 460 1351 469
+      V486Q1351 498 1358 503L1424 558Q1430 563 1440 563Q1461 563 1470 567.5
+      C1467 534 1470 481 1470 426Q1470 393 1475 369Z
+      M1684 391.3H1749C1774 391.3 1791 408 1791 433V517C1791 543 1774 559 1749 559H1684
+      C1659 559 1641.5 543 1641.5 517V433C1641.5 408 1659 391.3 1684 391.3Z"/>
+  </g>
+  <path fill="#fe5c01" d="M263 649V212Q263 170.5 304 170.5H434Q440.5 170.5 440.5 165V122
+    Q440.5 118 445 118H566Q572.5 118 572.5 112V63Q572.5 59 577 59H670Q674.5 59 674.5 63V116
+    Q674.5 120.5 670 120.5H640Q634.5 120.5 634.5 126V176Q634.5 180 630 180H582
+    Q577 180 577 185V213Q577 218 582 218L665 218.5Q670 218.5 670 213V159Q670 155 674 155H743
+    Q747.5 155 747.5 150V111Q747.5 108 751 108H811Q814.5 108 814.5 111V149Q814.5 152 811 152H783
+    Q776.5 152 776.5 158V205Q776.5 209.5 772 209.5H719Q713.5 209.5 713.5 215V234
+    Q713.5 239 718 241C761 266 780.5 307 780.5 368V381C780.5 479 727 538.5 632 538.5L456 539
+    Q449.5 539 449.5 546V650Q449.5 685.5 415 685.5H298Q263 685.5 263 649Z"/>
+  <g fill="#fff6e9">
+    <rect x="428.5" y="296.5" width="65" height="114.5" rx="7"/>
+    <rect x="580" y="296.5" width="65" height="114.5" rx="7"/>
+  </g>
+  <rect x="859" y="151.5" width="146" height="127" rx="39" fill="#fe5201"/>
+</svg>
+  <rect x="76" y="172" width="259" height="53" rx="26.5" fill="#290F09"/>
+  <text x="103" y="207" font-size="26" font-weight="700" font-family="Consolas, monospace" fill="#FFF9EC" letter-spacing=".3">pikoapi.com</text>
+  <path d="M287 207l17-17m-16 0h16v16" fill="none" stroke="#FF8C45" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#EA6623" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M413 133h80c47 0 39-65 90-65h501" stroke-dasharray="5 11"/>
+    <path d="M493 133c47 0 30 63 90 63h471" stroke-dasharray="5 11"/>
+    <path d="M442 133h133" stroke-dasharray="5 11"/>
+    <circle cx="414" cy="133" r="9" fill="#FF742D"/>
+    <circle cx="494" cy="133" r="7" fill="#FFFEF3"/>
+  </g>
+  <g stroke="#2D180F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(634 135) rotate(-9)">
+      <rect x="-79" y="-72" width="160" height="154" rx="35" fill="#30170F"/>
+      <rect x="-82" y="-80" width="160" height="154" rx="35" fill="#FF8845"/>
+      <path d="M-51-26q0-16 16-16h66q16 0 16 16v39q0 16-16 16H-7L-35 47V29q-16 0-16-16Z" fill="#FFF8E7"/>
+      <path d="M-28-16h50M-28 3H7" stroke-width="6"/>
+    </g>
+    <g transform="translate(842 121) rotate(4)">
+      <rect x="-79" y="-72" width="160" height="154" rx="35" fill="#30170F"/>
+      <rect x="-82" y="-80" width="160" height="154" rx="35" fill="#84CDFB"/>
+      <rect x="-53" y="-45" width="101" height="85" rx="13" fill="#FFFAEE"/>
+      <circle cx="19" cy="-18" r="10" fill="#FFB83F" stroke-width="4"/>
+      <path d="M-53 17l29-31L0 8l15-11 33 26v5q0 12-13 12h-75q-13 0-13-13Z" fill="#79DAB0"/>
+    </g>
+    <g transform="translate(1049 138) rotate(10)">
+      <rect x="-79" y="-72" width="160" height="154" rx="35" fill="#30170F"/>
+      <rect x="-82" y="-80" width="160" height="154" rx="35" fill="#BBB0FF"/>
+      <rect x="-52" y="-44" width="100" height="82" rx="16" fill="#FFF8EE"/>
+      <path d="M-15-24l35 21-35 21Z" fill="#FF7632"/>
+    </g>
+    <path d="M358 24q1 18 19 19-18 2-19 20-2-18-19-20 17-1 19-19Z" fill="#FF913D" stroke-width="3"/>
+    <path d="M741 188q2 22 24 24-22 1-24 23-1-22-23-23 22-2 23-24Z" fill="#FFCA49" stroke-width="3.5"/>
+    <path d="M1134 25l-8 15m35 8-16 7" stroke="#ED651E" stroke-width="6"/>
+  </g>
+</svg>

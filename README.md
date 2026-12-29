@@ -1,3 +1,7 @@
+<p align="center">
+  <strong>简体中文</strong> &nbsp;·&nbsp; <a href="./i18n/README.en.md">English</a> &nbsp;·&nbsp; <a href="./i18n/README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="./i18n/README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="./i18n/README.fr.md">Français</a> &nbsp;·&nbsp; <a href="./i18n/README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="./i18n/README.vi.md">Tiếng Việt</a>
+</p>
+
 [![Piko 大模型 API · 点击进入官网](./piko.svg)](https://pikoapi.com/)
 
 <h1 align="center">Piko 大模型 API</h1>
@@ -171,3 +175,6 @@ print(reply.choices[0].message.content)
   <a href="https://pikoapi.com/about#faq">常见问题</a>
 </p>
 
+<p align="center">
+  <strong>简体中文</strong> &nbsp;·&nbsp; <a href="./i18n/README.en.md">English</a> &nbsp;·&nbsp; <a href="./i18n/README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="./i18n/README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="./i18n/README.fr.md">Français</a> &nbsp;·&nbsp; <a href="./i18n/README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="./i18n/README.vi.md">Tiếng Việt</a>
+</p>
